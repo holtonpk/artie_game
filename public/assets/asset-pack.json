@@ -1,0 +1,455 @@
+{
+    "section1": {
+        "files": [
+            {
+                "url": "assets/again_button.png",
+                "type": "image",
+                "key": "again_button"
+            },
+            {
+                "url": [
+                    "assets/countdown.mp3"
+                ],
+                "type": "audio",
+                "key": "countdown"
+            },
+            {
+                "url": [
+                    "assets/damage_1.mp3"
+                ],
+                "type": "audio",
+                "key": "damage_1"
+            },
+            {
+                "url": [
+                    "assets/damage_2.mp3"
+                ],
+                "type": "audio",
+                "key": "damage_2"
+            },
+            {
+                "url": "/assets/intro_border_branded_2.png",
+                "type": "image",
+                "key": "intro_border_2"
+            },
+           
+            {
+                "url": "assets/dino.png",
+                "key": "dino",
+                "type": "image"
+            },
+            {
+                "url": "assets/explosion_blue.png",
+                "type": "image",
+                "key": "explosion_blue"
+            },
+            {
+                "url": "assets/explosion_purple_new.png",
+                "type": "image",
+                "key": "explosion_purple"
+            },
+            {
+                "url": "assets/explosion_red_new.png",
+                "type": "image",
+                "key": "explosion_red"
+            },
+            {
+                "url": "assets/explosion_yellow_new.png",
+                "type": "image",
+                "key": "explosion_yellow"
+            },
+            {
+                "url": [
+                    "assets/game_over_song.mp3"
+                ],
+                "type": "audio",
+                "key": "game_over_song"
+            },
+            {
+                "url": [
+                    "assets/game_over_voice.mp3"
+                ],
+                "type": "audio",
+                "key": "game_over_voice"
+            },
+            {
+                "url": "assets/gameover.png",
+                "type": "image",
+                "key": "gameover"
+            },
+            {
+                "url": "assets/desktopOnly_image.jpeg",
+                "type": "image",
+                "key": "desktop_only"
+            },
+            {
+                "url": "assets/artie_cta_button.png",
+                "type": "image",
+                "key": "artie_cta_button"
+            },
+            {
+                "url": "/assets/super_sprite_small.png",
+                "frameConfig": {
+                    "frameWidth": 358,
+                    "frameHeight": 411,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "super_sprite"
+            },
+            {
+                "url": "assets/Gemini_Generated_Image_lqx0illqx0illqx0.webp",
+                "type": "image",
+                "key": "Gemini_Generated_Image_lqx0illqx0illqx0"
+            },
+            {
+                "url": "assets/Hacker_sprite_good.png",
+                "frameConfig": {
+                    "frameWidth": 269,
+                    "frameHeight": 335,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "Hacker_sprite"
+            },
+            {
+                "url": "assets/intro_border.png",
+                "type": "image",
+                "key": "intro_border"
+            },
+            {
+                "url": "assets/intro_border_2.png",
+                "type": "image",
+                "key": "intro_border_2"
+            },
+            {
+                "url": [
+                    "assets/intro_video_2.mp4"
+                ],
+                "type": "video",
+                "key": "intro_video"
+            },
+            {
+                "url": "assets/latency_bar.png",
+                "type": "image",
+                "key": "latency_bar"
+            },
+            {
+                "url": "assets/latency_bar_real.png",
+                "type": "image",
+                "key": "latency_bar_real"
+            },
+            {
+                "url": "assets/latency_score_bar.png",
+                "type": "image",
+                "key": "latency_score_bar"
+            },
+            {
+                "url": "assets/latency_text.png",
+                "type": "image",
+                "key": "latency_text"
+            },
+            {
+                "url": "assets/menu_backdrop.png",
+                "type": "image",
+                "key": "menu_backdrop"
+            },
+            {
+                "url": "assets/New Project (10).png",
+                "type": "image",
+                "key": "New Project (10)"
+            },
+            {
+                "url": "assets/packet_blue.png",
+                "type": "image",
+                "key": "packet_blue"
+            },
+            {
+                "url": "assets/packet_blue_magic.png",
+                "type": "image",
+                "key": "packet_blue_magic"
+            },
+            {
+                "url": "assets/packet_purple_new.png",
+                "type": "image",
+                "key": "packet_purple"
+            },
+            {
+                "url": "assets/packet_purple_magic.png",
+                "type": "image",
+                "key": "packet_purple_magic"
+            },
+            {
+                "url": "assets/packet_red_new.png",
+                "type": "image",
+                "key": "packet_red"
+            },
+            {
+                "url": "assets/packet_red_magic.png",
+                "type": "image",
+                "key": "packet_red_magic"
+            },
+            {
+                "url": "assets/packet_yellow_new.png",
+                "type": "image",
+                "key": "packet_yellow"
+            },
+            {
+                "url": "assets/packet_yellow_magic.png",
+                "type": "image",
+                "key": "packet_yellow_magic"
+            },
+            {
+                "url": "assets/PixelOperator.ttf",
+                "format": "truetype",
+                "descriptors": {},
+                "type": "font",
+                "key": "PixelOperator"
+            },
+            {
+                "url": "assets/PixelOperator-Bold.ttf",
+                "format": "truetype",
+                "descriptors": {},
+                "type": "font",
+                "key": "PixelOperator-Bold"
+            },
+            {
+                "url": "assets/play_menu_buttons_sprite.png",
+                "frameConfig": {
+                    "frameWidth": 394,
+                    "frameHeight": 110,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 27,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "play_menu_buttons_sprite"
+            },
+            {
+                "url": [
+                    "assets/point_1.mp3"
+                ],
+                "type": "audio",
+                "key": "point_1"
+            },
+            {
+                "url": [
+                    "assets/point_2.mp3"
+                ],
+                "type": "audio",
+                "key": "point_2"
+            },
+            {
+                "url": "assets/rebot_face_sprite.png",
+                "frameConfig": {
+                    "frameWidth": 405,
+                    "frameHeight": 421,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 40,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "robot_face_sprite"
+            },
+            {
+                "url": "assets/robot_happy.png",
+                "type": "image",
+                "key": "robot_happy"
+            },
+            {
+                "url": "assets/robot_sprite.png",
+                "frameConfig": {
+                    "frameWidth": 90,
+                    "frameHeight": 97,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "robot_sprite"
+            },
+            {
+                "url": "assets/robot_text_box.png",
+                "type": "image",
+                "key": "robot_text_box"
+            },
+            {
+                "url": [
+                    "assets/robot_tick.mp3"
+                ],
+                "type": "audio",
+                "key": "robot_tick"
+            },
+            {
+                "url": [
+                    "assets/robot_typing_sound.mp3"
+                ],
+                "type": "audio",
+                "key": "robot_typing_sound"
+            },
+            {
+                "url": [
+                    "assets/Scene2_video.mp4"
+                ],
+                "type": "video",
+                "key": "Scene2_video"
+            },
+            {
+                "url": [
+                    "assets/scene3_intro.mp4"
+                ],
+                "type": "video",
+                "key": "scene3_intro_video"
+            },
+            {
+                "url": "assets/score_badge_new2.png",
+                "type": "image",
+                "key": "score_badge"
+            },
+            {
+                "url": "assets/score_badge_10.png",
+                "type": "image",
+                "key": "score_badge_10"
+            },
+            {
+                "url": "assets/server room bg 2.png",
+                "type": "image",
+                "key": "server room bg 2"
+            },
+            {
+                "url": "assets/server room background.png",
+                "type": "image",
+                "key": "server_room_background"
+            },
+            {
+                "url": "assets/server-bg.png",
+                "type": "image",
+                "key": "server-bg"
+            },
+            {
+                "url": "assets/ss.jpg",
+                "frameConfig": {
+                    "frameWidth": 32,
+                    "frameHeight": 32,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "ss"
+            },
+            {
+                "url": [
+                    "assets/success.mp3"
+                ],
+                "type": "audio",
+                "key": "success"
+            },
+            {
+                "url": "assets/super_sprite.png",
+                "frameConfig": {
+                    "frameWidth": 1434,
+                    "frameHeight": 1645,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "super_sprite"
+            },
+            {
+                "url": "assets/super_sprite (1).png",
+                "frameConfig": {
+                    "frameWidth": 358,
+                    "frameHeight": 411,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "super_sprite (1)"
+            },
+            {
+                "url": "assets/super_sprite_small.jpeg",
+                "type": "binary",
+                "key": "super_sprite_small"
+            },
+            {
+                "url": "assets/super_sprite_small.jpg",
+                "type": "image",
+                "key": "super_sprite_small_1"
+            },
+            {
+                "url": "assets/t_blue_new.png",
+                "type": "image",
+                "key": "t_blue"
+            },
+            {
+                "url": "assets/t_red_new.png",
+                "type": "image",
+                "key": "t_red"
+            },
+            {
+                "url": "assets/t_teal_new.png",
+                "type": "image",
+                "key": "t_teal"
+            },
+            {
+                "url": "assets/t_yellow_new.png",
+                "type": "image",
+                "key": "t_yellow"
+            },
+            {
+                "url": "assets/tube-overlay.png",
+                "type": "image",
+                "key": "tube-overlay"
+            },
+            {
+                "url": "assets/Wizard_sprite.png",
+                "frameConfig": {
+                    "frameWidth": 281,
+                    "frameHeight": 332,
+                    "startFrame": 0,
+                    "endFrame": -1,
+                    "spacing": 0,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "Wizard_sprite"
+            },
+            {
+                "url": "assets/worker_sprite.png",
+                "frameConfig": {
+                    "frameWidth": 270,
+                    "frameHeight": 347,
+                    "startFrame": 0,
+                    "endFrame": 4,
+                    "spacing": 10,
+                    "margin": 0
+                },
+                "type": "spritesheet",
+                "key": "worker_sprite"
+            }
+        ]
+    },
+    "meta": {
+        "app": "Phaser Editor 2D - Asset Pack Editor",
+        "contentType": "phasereditor2d.pack.core.AssetContentType",
+        "url": "https://phasereditor2d.com",
+        "version": 2,
+        "showAllFilesInBlocks": false,
+        "visible": true
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "artie-game",
+  "private": true,
+  "scripts": {
+    "dev": "npx http-server public -p 3000 -c-1 --cors"
+  }
+}

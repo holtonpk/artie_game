@@ -1,0 +1,96 @@
+{
+    "id": "bdbdfac3-7cec-466e-a198-3776445b9863",
+    "sceneType": "SCENE",
+    "settings": {
+        "exportClass": true,
+        "autoImport": true,
+        "importFileExtension": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "Scene1",
+        "borderWidth": 1280,
+        "borderHeight": 720
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "da7dbb8d-f55f-4049-ac13-40bdb7f5fce6",
+            "label": "packet_sprite0",
+            "texture": {
+                "key": "packet-sprite",
+                "frame": 0
+            },
+            "x": 1244,
+            "y": 276,
+            "scaleX": 0.4,
+            "scaleY": 0.4
+        },
+        {
+            "type": "Image",
+            "id": "b4cabafb-4910-4842-85e0-ddbb3540327e",
+            "label": "server_bg",
+            "texture": {
+                "key": "server-bg"
+            },
+            "x": 643,
+            "y": 355,
+            "scaleX": 0.9599077290335043,
+            "scaleY": 0.9718407050452101
+        },
+        {
+            "type": "Image",
+            "id": "2247dbff-2a2b-44a8-a7d5-85a96cb182f8",
+            "label": "tube_blue",
+            "texture": {
+                "key": "tube_blue"
+            },
+            "x": 1185,
+            "y": 191,
+            "scaleX": 0.6397471534899352,
+            "scaleY": 0.5563845552949562
+        },
+        {
+            "type": "Image",
+            "id": "45a27193-3955-4c14-b857-beeb6283ad15",
+            "label": "tube_yellow",
+            "texture": {
+                "key": "tube_yellow"
+            },
+            "x": 1237,
+            "y": 360,
+            "scaleX": 0.6013770113272753,
+            "scaleY": 0.44840492442686986
+        },
+        {
+            "type": "Image",
+            "id": "7bd72c6e-a913-485d-b407-4f154a2eb704",
+            "label": "tube_red",
+            "texture": {
+                "key": "tube_red"
+            },
+            "x": 83,
+            "y": 360,
+            "scaleX": 0.5710867491985493,
+            "scaleY": 0.45911838003833527
+        },
+        {
+            "type": "Image",
+            "id": "72c5cefa-cbe1-4f23-ba6f-81831555930e",
+            "label": "tube_teal",
+            "texture": {
+                "key": "tube_teal"
+            },
+            "x": 141,
+            "y": 191,
+            "scaleX": 0.7877651888857901,
+            "scaleY": 0.5617993203305085
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}

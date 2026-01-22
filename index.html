@@ -1,0 +1,63 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+
+    <title>Real-Time Pipeline Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@v3.88.2/dist/phaser.min.js"></script>
+    <script>
+      // Mobile detection and overlay
+      function isMobile() {
+        return /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+          navigator.userAgent
+        );
+      }
+
+      if (isMobile()) {
+        document.getElementById("desktop-only-overlay").style.display = "flex";
+      }
+    </script>
+    <script src="src/main.js" type="module"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: #2f2f2f;
+        margin: 0;
+        padding: 0;
+      }
+
+      #desktop-only-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.92);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 999999;
+      }
+
+      #desktop-only-overlay img {
+        max-width: 90vw;
+        max-height: 90vh;
+        object-fit: contain;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Desktop-only overlay (blocks mobile) -->
+    <div id="desktop-only-overlay">
+      <img src="public/assets/desktopOnly_image.jpeg" alt="Desktop Only" />
+    </div>
+  </body>
+</html>

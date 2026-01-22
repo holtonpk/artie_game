@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Real-Time Data Pipeline Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@v3.88.2/dist/phaser.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: #2f2f2f;
+        margin: 0;
+        padding: 0;
+      }
+
+      #desktop-only-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.92);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 999999;
+      }
+
+      #desktop-only-overlay img {
+width: 100vw;
+
+        object-fit: contain;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Desktop-only overlay (blocks mobile) -->
+    <div id="desktop-only-overlay">
+      <img src="/assets/desktopOnly_image.jpeg" alt="Desktop Only" />
+    </div>
+
+    <!-- Load scenes in order (no modules) -->
+    <!-- Load ScriptedSequence first (used by tutorial scenes) -->
+    <script src="/scenes/ScriptedSequence.js"></script>
+    <script src="/scenes/Level.js"></script>
+    <script src="/scenes/Preload.js"></script>
+    <script src="/scenes/Scene1.js"></script>
+    <script src="/scenes/Scene2.js"></script>
+    <script src="/scenes/Scene1-tutorial.js"></script>
+    <script src="/scenes/Scene2-tutorial.js"></script>
+    <script src="/scenes/Intro.js"></script>
+    <script src="/scenes/Scene3.js"></script>
+    <script src="/scenes/Scene3-tutorial.js"></script>
+    <script src="/main.js"></script>
+    <script>
+      // Mobile detection and overlay
+      function isMobile() {
+        return /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
+          navigator.userAgent
+        );
+      }
+
+      if (isMobile()) {
+        document.getElementById("desktop-only-overlay").style.display = "flex";
+      }
+
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+  </body>
+</html>
